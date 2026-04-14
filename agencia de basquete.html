@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Agência de Basquete</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0d0d0d;
+      color: #fff;
+    }
+
+    header {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1546519638-68e109498ffc') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header div {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #ff6600;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff3300;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+
+    footer {
+      background: #000;
+      padding: 30px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h1>Leve seu basquete ao próximo nível</h1>
+      <p>Treinamento, carreira e oportunidades para atletas</p>
+      <a href="#contato" class="btn">Quero entrar</a>
+    </div>
+  </header>
+
+  <!-- SOBRE -->
+  <section>
+    <div class="container">
+      <h2>Sobre a Agência</h2>
+      <p>
+        Somos especialistas no desenvolvimento de atletas de basquete,
+        oferecendo treinamento profissional, gestão de carreira e conexão
+        com oportunidades reais no esporte.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section>
+    <div class="container">
+      <h2>O que oferecemos</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🏀 Treinamento</h3>
+          <p>Desenvolvimento técnico, físico e mental</p>
+        </div>
+
+        <div class="card">
+          <h3>📈 Carreira</h3>
+          <p>Planejamento e crescimento no esporte</p>
+        </div>
+
+        <div class="card">
+          <h3>🌍 Oportunidades</h3>
+          <p>Conexões com clubes e peneiras</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section>
+    <div class="container">
+      <h2>Resultados</h2>
+      <p>+100 atletas desenvolvidos</p>
+      <p>Jogadores encaminhados para clubes</p>
+      <p>Participação em campeonatos</p>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section>
+    <div class="container">
+      <h2>Pronto para evoluir?</h2>
+      <a href="#contato" class="btn">Quero fazer parte</a>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="container">
+      <h2>Contato</h2>
+      <p>WhatsApp: (11) 99999-9999</p>
+      <p>Instagram: @suaagencia</p>
+      <p>Email: contato@suaagencia.com</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Agência de Basquete</p>
+  </footer>
+
+</body>
+
+</html>
